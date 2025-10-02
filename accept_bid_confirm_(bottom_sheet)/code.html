@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>CleanBid - Confirm Booking</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#1193d4",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101c22",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings:
+            'FILL' 0,
+            'wght' 400,
+            'GRAD' 0,
+            'opsz' 24
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative flex min-h-screen w-full flex-col justify-end">
+<div class="absolute inset-0 bg-black/40"></div>
+<div class="relative flex flex-col bg-background-light dark:bg-background-dark rounded-t-xl">
+<div class="flex h-8 w-full items-center justify-center pt-2">
+<div class="h-1.5 w-10 rounded-full bg-primary/20 dark:bg-primary/30"></div>
+</div>
+<div class="p-4">
+<h1 class="text-2xl font-bold text-black dark:text-white mb-6">Confirm your booking</h1>
+<div class="space-y-4 mb-6">
+<div class="flex items-center gap-4">
+<div class="flex items-center justify-center rounded-lg bg-primary/10 dark:bg-primary/20 size-12 shrink-0">
+<svg class="text-primary size-6" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg>
+</div>
+<div>
+<p class="font-medium text-black dark:text-white">Home Cleaning</p>
+<p class="text-sm text-black/60 dark:text-white/60">123 Main St, Anytown, USA</p>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<div class="flex items-center justify-center rounded-lg bg-primary/10 dark:bg-primary/20 size-12 shrink-0">
+<svg class="text-primary size-6" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><rect height="18" rx="2" ry="2" width="18" x="3" y="4"></rect><line x1="16" x2="16" y1="2" y2="6"></line><line x1="8" x2="8" y1="2" y2="6"></line><line x1="3" x2="21" y1="10" y2="10"></line></svg>
+</div>
+<div>
+<p class="font-medium text-black dark:text-white">Date &amp; Time</p>
+<p class="text-sm text-black/60 dark:text-white/60">Fri, Jul 26 · 10:00 AM - 12:00 PM</p>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<div class="flex items-center justify-center rounded-lg bg-primary/10 dark:bg-primary/20 size-12 shrink-0">
+<svg class="text-primary size-6" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+</div>
+<div>
+<p class="font-medium text-black dark:text-white">Duration</p>
+<p class="text-sm text-black/60 dark:text-white/60">2 hours</p>
+</div>
+</div>
+</div>
+<div class="rounded-lg bg-primary/10 dark:bg-primary/20 p-3 text-center mb-6">
+<p class="text-sm text-primary dark:text-primary/90">Your payment will be held until the cleaning is completed to your satisfaction.</p>
+</div>
+<div class="space-y-2 border-t border-black/10 dark:border-white/10 pt-4 mb-6">
+<div class="flex justify-between">
+<p class="text-sm text-black/60 dark:text-white/60">Cleaning Fee</p>
+<p class="text-sm text-black dark:text-white">$120.00</p>
+</div>
+<div class="flex justify-between">
+<p class="text-sm text-black/60 dark:text-white/60">Service Fee</p>
+<p class="text-sm text-black dark:text-white">$10.00</p>
+</div>
+<div class="flex justify-between font-bold">
+<p class="text-black dark:text-white">Total</p>
+<p class="text-black dark:text-white">$130.00</p>
+</div>
+</div>
+<div class="flex gap-4">
+<button class="flex-1 rounded-lg h-12 bg-primary/20 dark:bg-primary/30 text-primary font-bold">
+                        Cancel
+                    </button>
+<button class="flex-1 rounded-lg h-12 bg-primary text-white font-bold">
+                        Accept
+                    </button>
+</div>
+</div>
+<div class="h-8"></div>
+</div>
+</div>
+
+</body></html>

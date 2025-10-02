@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>CleanBid Cleaner Profile</title>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#1193d4",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101c22",
+                        "text-light": "#0d171b",
+                        "text-dark": "#e7eff3",
+                        "text-subtle-light": "#4c809a",
+                        "text-subtle-dark": "#a7b6bf",
+                        "border-light": "#cfdfe7",
+                        "border-dark": "#2a3b45",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="flex flex-col min-h-screen">
+<header class="sticky top-0 z-10 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm border-b border-border-light dark:border-border-dark">
+<div class="container mx-auto px-4">
+<div class="flex items-center justify-between h-16">
+<div class="w-10"></div>
+<h1 class="text-lg font-bold text-text-light dark:text-text-dark">Profile</h1>
+<button class="w-10 h-10 flex items-center justify-center text-text-light dark:text-text-dark">
+<span class="material-symbols-outlined">
+                            settings
+                        </span>
+</button>
+</div>
+</div>
+</header>
+<main class="flex-grow">
+<div class="container mx-auto px-4 py-6">
+<div class="flex flex-col items-center text-center">
+<img alt="Sophia Carter profile picture" class="w-28 h-28 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD7Yq-1FD-MFfw-xmuUzHpVYBvFL0QgUpVFzXCKcCyYgWhOIOs09KcWB27HrpaHElXIJTvAGGK7TnGs0DFRhkNR3nmmXV62OFrYTSr9PVlX69xIbp4oaiQJBsQCgVoVsRq_XwFeslRL3E1Lkq9knV1Sug-nkYnz1F0gcqfE484dbaS_qJj2L-R0t3K_xbvIcdKUT1gy_PDOQT5TVTXNKIpT8S6Wqe7aTJGvjBA7ihfwXOF0BL2UtJ3BQoZLCJHHrAChCIVFWH6eOGJk"/>
+<h2 class="mt-4 text-2xl font-bold text-text-light dark:text-text-dark">Sophia Carter</h2>
+<p class="text-text-subtle-light dark:text-text-subtle-dark">Joined 2022</p>
+</div>
+<div class="mt-6 grid grid-cols-3 gap-3">
+<div class="bg-background-light dark:bg-background-dark/50 border border-border-light dark:border-border-dark rounded-xl p-3 flex flex-col items-center justify-center text-center">
+<p class="text-xl font-bold text-primary">4.8</p>
+<p class="text-xs text-text-subtle-light dark:text-text-subtle-dark mt-1">Rating</p>
+</div>
+<div class="bg-background-light dark:bg-background-dark/50 border border-border-light dark:border-border-dark rounded-xl p-3 flex flex-col items-center justify-center text-center">
+<p class="text-xl font-bold text-primary">120</p>
+<p class="text-xs text-text-subtle-light dark:text-text-subtle-dark mt-1">Jobs</p>
+</div>
+<div class="bg-background-light dark:bg-background-dark/50 border border-border-light dark:border-border-dark rounded-xl p-3 flex flex-col items-center justify-center text-center">
+<p class="text-xl font-bold text-primary">50</p>
+<p class="text-xs text-text-subtle-light dark:text-text-subtle-dark mt-1">Clients</p>
+</div>
+</div>
+<div class="mt-8">
+<h3 class="text-lg font-bold text-text-light dark:text-text-dark">Review Summary</h3>
+<div class="mt-4 flex flex-col sm:flex-row items-start gap-6">
+<div class="flex flex-col items-center sm:items-start">
+<p class="text-4xl font-bold text-text-light dark:text-text-dark">4.8</p>
+<div class="flex mt-1">
+<span class="material-symbols-outlined text-primary text-base">star</span>
+<span class="material-symbols-outlined text-primary text-base">star</span>
+<span class="material-symbols-outlined text-primary text-base">star</span>
+<span class="material-symbols-outlined text-primary text-base">star</span>
+<span class="material-symbols-outlined text-primary text-base">star_half</span>
+</div>
+<p class="mt-1 text-sm text-text-subtle-light dark:text-text-subtle-dark">Based on 120 reviews</p>
+</div>
+<div class="w-full flex-grow">
+<div class="grid grid-cols-[auto_1fr_auto] items-center gap-x-3 gap-y-2 text-sm">
+<span class="text-text-light dark:text-text-dark">5</span>
+<div class="h-1.5 rounded-full bg-border-light dark:bg-border-dark"><div class="h-1.5 rounded-full bg-primary" style="width: 75%;"></div></div>
+<span class="text-text-subtle-light dark:text-text-subtle-dark">75%</span>
+<span class="text-text-light dark:text-text-dark">4</span>
+<div class="h-1.5 rounded-full bg-border-light dark:bg-border-dark"><div class="h-1.5 rounded-full bg-primary" style="width: 15%;"></div></div>
+<span class="text-text-subtle-light dark:text-text-subtle-dark">15%</span>
+<span class="text-text-light dark:text-text-dark">3</span>
+<div class="h-1.5 rounded-full bg-border-light dark:bg-border-dark"><div class="h-1.5 rounded-full bg-primary" style="width: 5%;"></div></div>
+<span class="text-text-subtle-light dark:text-text-subtle-dark">5%</span>
+<span class="text-text-light dark:text-text-dark">2</span>
+<div class="h-1.5 rounded-full bg-border-light dark:bg-border-dark"><div class="h-1.5 rounded-full bg-primary" style="width: 3%;"></div></div>
+<span class="text-text-subtle-light dark:text-text-subtle-dark">3%</span>
+<span class="text-text-light dark:text-text-dark">1</span>
+<div class="h-1.5 rounded-full bg-border-light dark:bg-border-dark"><div class="h-1.5 rounded-full bg-primary" style="width: 2%;"></div></div>
+<span class="text-text-subtle-light dark:text-text-subtle-dark">2%</span>
+</div>
+</div>
+</div>
+</div>
+<div class="mt-8">
+<h3 class="text-lg font-bold text-text-light dark:text-text-dark">Badges</h3>
+<div class="mt-3 flex flex-wrap gap-2">
+<div class="flex items-center gap-x-2 rounded-lg bg-primary/10 dark:bg-primary/20 px-3 py-1.5 text-sm font-medium text-primary">
+<span class="material-symbols-outlined text-base">military_tech</span>Top Rated
+                        </div>
+<div class="flex items-center gap-x-2 rounded-lg bg-primary/10 dark:bg-primary/20 px-3 py-1.5 text-sm font-medium text-primary">
+<span class="material-symbols-outlined text-base">verified</span>Verified
+                        </div>
+<div class="flex items-center gap-x-2 rounded-lg bg-primary/10 dark:bg-primary/20 px-3 py-1.5 text-sm font-medium text-primary">
+<span class="material-symbols-outlined text-base">shield_person</span>Background Checked
+                        </div>
+</div>
+</div>
+<div class="mt-8 divide-y divide-border-light dark:divide-border-dark border-y border-border-light dark:border-border-dark">
+<div class="flex items-center gap-4 py-4">
+<div class="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-primary/10 dark:bg-primary/20 text-primary">
+<span class="material-symbols-outlined">fmd_good</span>
+</div>
+<div class="flex-grow">
+<p class="font-medium text-text-light dark:text-text-dark">Service Radius</p>
+<p class="text-sm text-text-subtle-light dark:text-text-subtle-dark">10 miles</p>
+</div>
+<button class="text-sm font-bold text-primary">Edit</button>
+</div>
+<div class="flex items-center gap-4 py-4">
+<div class="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-primary/10 dark:bg-primary/20 text-primary">
+<span class="material-symbols-outlined">event_available</span>
+</div>
+<div class="flex-grow">
+<p class="font-medium text-text-light dark:text-text-dark">Availability</p>
+<p class="text-sm text-text-subtle-light dark:text-text-subtle-dark">Available</p>
+</div>
+<button class="text-sm font-bold text-primary">Edit</button>
+</div>
+</div>
+</div>
+</main>
+<footer class="sticky bottom-0 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm border-t border-border-light dark:border-border-dark">
+<div class="container mx-auto px-4">
+<div class="flex justify-around items-center h-20">
+<a class="flex flex-col items-center gap-1 text-text-subtle-light dark:text-text-subtle-dark" href="#" data-tab="feed">
+<span class="material-symbols-outlined">home</span>
+<span class="text-xs font-medium">Feed</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-text-subtle-light dark:text-text-subtle-dark" href="#" data-tab="my_jobs">
+<span class="material-symbols-outlined">work</span>
+<span class="text-xs font-medium">My Jobs</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-text-subtle-light dark:text-text-subtle-dark" href="#" data-tab="chat">
+<span class="material-symbols-outlined">chat_bubble</span>
+<span class="text-xs font-medium">Chat</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-text-subtle-light dark:text-text-subtle-dark" href="#" data-tab="earnings">
+<span class="material-symbols-outlined">paid</span>
+<span class="text-xs font-medium">Earnings</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-primary" href="#" data-tab="profile">
+<span class="material-symbols-outlined">person</span>
+<span class="text-xs font-bold">Profile</span>
+</a>
+</div>
+</div>
+</footer>
+</div>
+
+</body></html>

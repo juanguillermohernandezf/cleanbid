@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>CleanBid - My Bids</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#1193d4",
+              "background-light": "#f6f7f8",
+              "background-dark": "#101c22",
+              "foreground-light": "#0d171b",
+              "foreground-dark": "#f6f7f8",
+              "subtle-light": "#4c809a",
+              "subtle-dark": "#a0b8c3",
+              "border-light": "#e7eff3",
+              "border-dark": "#1f2e35"
+            },
+            fontFamily: {
+              "display": ["Manrope"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .text-foreground-light { color: #0d171b; }
+        .dark .text-foreground-dark { color: #f6f7f8; }
+        .text-subtle-light { color: #4c809a; }
+        .dark .text-subtle-dark { color: #a0b8c3; }
+        .border-border-light { border-color: #e7eff3; }
+        .dark .border-border-dark { border-color: #1f2e35; }
+        .bg-background-light { background-color: #f6f7f8; }
+        .dark .bg-background-dark { background-color: #101c22; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col justify-between overflow-x-hidden">
+<div class="flex flex-col">
+<header class="flex items-center p-4 pb-2 justify-between bg-background-light dark:bg-background-dark">
+<button class="flex items-center justify-center h-10 w-10 text-foreground-light dark:text-foreground-dark">
+<svg fill="currentColor" height="24" viewBox="0 0 256 256" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M224,128a8,8,0,0,1-8,8H59.31l58.35,58.34a8,8,0,0,1-11.32,11.32l-72-72a8,8,0,0,1,0-11.32l72-72a8,8,0,0,1,11.32,11.32L59.31,120H216A8,8,0,0,1,224,128Z"></path>
+</svg>
+</button>
+<h1 class="text-lg font-bold text-foreground-light dark:text-foreground-dark flex-1 text-center pr-10">My Bids</h1>
+</header>
+<div class="border-b border-border-light dark:border-border-dark">
+<nav class="flex px-4 gap-4">
+<a class="flex-1 text-center py-3 border-b-2 border-primary text-primary font-bold text-sm" href="#">Pending</a>
+<a class="flex-1 text-center py-3 border-b-2 border-transparent text-subtle-light dark:text-subtle-dark font-bold text-sm" href="#">Awarded</a>
+<a class="flex-1 text-center py-3 border-b-2 border-transparent text-subtle-light dark:text-subtle-dark font-bold text-sm" href="#">Completed</a>
+</nav>
+</div>
+<main class="flex flex-col p-4 gap-3">
+<div class="flex items-center justify-between gap-4 p-4 rounded-lg bg-white dark:bg-background-dark border border-border-light dark:border-border-dark">
+<div class="flex flex-col">
+<p class="font-bold text-base text-foreground-light dark:text-foreground-dark">2-bedroom apartment</p>
+<p class="text-sm text-subtle-light dark:text-subtle-dark">Bid placed on 07/15/2024</p>
+</div>
+<div class="text-lg font-bold text-primary">$120</div>
+</div>
+<div class="flex items-center justify-between gap-4 p-4 rounded-lg bg-white dark:bg-background-dark border border-border-light dark:border-border-dark">
+<div class="flex flex-col">
+<p class="font-bold text-base text-foreground-light dark:text-foreground-dark">3-bedroom house</p>
+<p class="text-sm text-subtle-light dark:text-subtle-dark">Bid placed on 07/14/2024</p>
+</div>
+<div class="text-lg font-bold text-primary">$150</div>
+</div>
+<div class="flex items-center justify-between gap-4 p-4 rounded-lg bg-white dark:bg-background-dark border border-border-light dark:border-border-dark">
+<div class="flex flex-col">
+<p class="font-bold text-base text-foreground-light dark:text-foreground-dark">1-bedroom condo</p>
+<p class="text-sm text-subtle-light dark:text-subtle-dark">Bid placed on 07/13/2024</p>
+</div>
+<div class="text-lg font-bold text-primary">$90</div>
+</div>
+</main>
+</div>
+<footer class="sticky bottom-0 bg-background-light dark:bg-background-dark border-t border-border-light dark:border-border-dark">
+<nav class="flex justify-around items-center px-2 pt-2 pb-4">
+<a class="flex flex-col items-center gap-1 text-subtle-light dark:text-subtle-dark w-1/5" href="#" data-tab="feed">
+<span class="material-symbols-outlined">home</span>
+<span class="text-xs font-medium">Feed</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-primary w-1/5" href="#" data-tab="my_jobs">
+<span class="material-symbols-outlined">work</span>
+<span class="text-xs font-medium">My Jobs</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-subtle-light dark:text-subtle-dark w-1/5" href="#" data-tab="chat">
+<span class="material-symbols-outlined">chat_bubble</span>
+<span class="text-xs font-medium">Chat</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-subtle-light dark:text-subtle-dark w-1/5" href="#" data-tab="earnings">
+<span class="material-symbols-outlined">paid</span>
+<span class="text-xs font-medium">Earnings</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-subtle-light dark:text-subtle-dark w-1/5" href="#" data-tab="profile">
+<span class="material-symbols-outlined">person</span>
+<span class="text-xs font-medium">Profile</span>
+</a>
+</nav>
+</footer>
+</div>
+
+</body></html>

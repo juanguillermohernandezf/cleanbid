@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>CleanBid Onboarding</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#1193d4",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101c22",
+                        "foreground-light": "#101c22",
+                        "foreground-dark": "#f6f7f8",
+                        "card-light": "#ffffff",
+                        "card-dark": "#1b2a33",
+                        "input-light": "#eef2f5",
+                        "input-dark": "#233640",
+                        "placeholder-light": "#6b7f8a",
+                        "placeholder-dark": "#8a9fab",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "0.75rem",
+                        "xl": "1rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-display bg-background-light dark:bg-background-dark">
+<div class="flex flex-col h-screen justify-between max-w-md mx-auto">
+<div class="p-6 pt-8">
+<header class="flex items-center mb-8">
+<button class="text-foreground-light dark:text-foreground-dark">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<h1 class="flex-1 text-center text-xl font-bold text-foreground-light dark:text-foreground-dark mr-6">About You</h1>
+</header>
+<main class="space-y-6">
+<div class="flex items-center space-x-4">
+<div class="relative w-24 h-24">
+<img alt="Profile photo" class="w-full h-full rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBw7gx0_NMCGBTtyCRc07hVmciAwa-2T5cBPZhlzRIky7aRoIEPndTEa710OpZb_eVwnVd4P72sY4n2_ZHymQNEqD0fb6VMQ6fKlpY-HrgFN0JXC0RMz9tHLRtl7pRdMoOYsOb4AXO3kqq0MC2uOmAZA4pZMeRayt-kAUsjp10Rx-uwj6Q9ogZM5wdOn0fscvR16F9JTg8tmWgKJBa0h-hBn2yHUmGOy-pS094-K_80AYPEhU81zXq2EbP4oeqMBUOMwSGPArxYrrRb"/>
+<button class="absolute bottom-0 right-0 bg-primary text-white rounded-full p-1.5 shadow-md">
+<span class="material-symbols-outlined text-base">photo_camera</span>
+</button>
+</div>
+<div class="flex-1 space-y-4">
+<input class="w-full bg-input-light dark:bg-input-dark text-foreground-light dark:text-foreground-dark placeholder-placeholder-light dark:placeholder-placeholder-dark border-none rounded-lg px-4 py-3 focus:ring-2 focus:ring-primary" placeholder="First name" type="text"/>
+<input class="w-full bg-input-light dark:bg-input-dark text-foreground-light dark:text-foreground-dark placeholder-placeholder-light dark:placeholder-placeholder-dark border-none rounded-lg px-4 py-3 focus:ring-2 focus:ring-primary" placeholder="Last name" type="text"/>
+</div>
+</div>
+<div>
+<label class="block text-sm font-medium text-foreground-light dark:text-foreground-dark mb-2" for="bio">Short Bio</label>
+<textarea class="w-full bg-input-light dark:bg-input-dark text-foreground-light dark:text-foreground-dark placeholder-placeholder-light dark:placeholder-placeholder-dark border-none rounded-lg px-4 py-3 focus:ring-2 focus:ring-primary" id="bio" name="bio" placeholder="Tell us a little about yourself..." rows="4"></textarea>
+</div>
+<div>
+<label class="block text-sm font-medium text-foreground-light dark:text-foreground-dark mb-2" for="experience">Years of Experience</label>
+<input class="w-full bg-input-light dark:bg-input-dark text-foreground-light dark:text-foreground-dark placeholder-placeholder-light dark:placeholder-placeholder-dark border-none rounded-lg px-4 py-3 focus:ring-2 focus:ring-primary" id="experience" name="experience" placeholder="e.g., 5" type="number"/>
+</div>
+</main>
+</div>
+<div class="p-6">
+<button class="w-full bg-primary text-white font-bold py-4 rounded-lg shadow-lg shadow-primary/30 hover:bg-opacity-90 transition-all duration-200">
+                Continue
+            </button>
+</div>
+</div>
+
+</body></html>

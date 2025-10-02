@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<title>CleanBid Review</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            colors: {
+              primary: '#1193d4',
+              'background-light': '#f6f7f8',
+              'background-dark': '#101c22',
+            },
+            fontFamily: {
+              display: ['Manrope'],
+            },
+            borderRadius: {
+              DEFAULT: '0.25rem',
+              lg: '0.5rem',
+              xl: '0.75rem',
+              full: '9999px',
+            },
+          },
+        },
+      };
+    </script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-800 dark:text-slate-200">
+<div class="flex h-full min-h-screen w-full flex-col">
+<header class="sticky top-0 z-10 flex items-center justify-between border-b border-slate-200/80 bg-background-light/80 px-4 py-3 backdrop-blur-sm dark:border-slate-800/80 dark:bg-background-dark/80">
+<button class="flex h-10 w-10 items-center justify-center rounded-full text-slate-600 hover:bg-slate-200 dark:text-slate-400 dark:hover:bg-slate-800">
+<span class="material-symbols-outlined"> close </span>
+</button>
+<h1 class="text-lg font-bold text-slate-900 dark:text-slate-50">
+          Review
+        </h1>
+<div class="w-10"></div>
+</header>
+<main class="flex-1 overflow-y-auto p-6">
+<div class="mx-auto max-w-md">
+<div class="flex items-center gap-4">
+<img alt="Sophia's profile picture" class="h-24 w-24 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDKW-pV8ieDt_KOY6yc3pQUBGThlogfMyhqr6LIZNiAf4ZsOEO4DJHEz7GrtQ7ReyZ7nWTkZ5lW9emREkcDbpmY5TBMc0fPktheBGnj_fiqznQWY8tio56-x-OYvX9MFrll5t8K7JJ53sSFtY0vqRqVLfH6lZol4A1B9Eui7NryBU7mafozlW7LyZWrYA5fz2CAbG2ubPN6BqzQZcR-91O5aw40WPFEkd-axqd9zpBpl2zYCXQvJ7zc2GLU_VEiGkMXnrBOcUW_mfum"/>
+<div>
+<p class="text-2xl font-bold text-slate-900 dark:text-slate-50">
+                Sophia
+              </p>
+<p class="text-base text-slate-500 dark:text-slate-400">
+                Cleaner
+              </p>
+</div>
+</div>
+<section class="mt-8">
+<h2 class="text-xl font-bold text-slate-900 dark:text-slate-50">
+              How was your cleaning?
+            </h2>
+<div class="mt-4 flex items-center justify-center space-x-2">
+<button class="text-3xl text-slate-300 transition-colors hover:text-primary dark:text-slate-600 dark:hover:text-primary">
+<span class="material-symbols-outlined !text-4xl">star</span>
+</button>
+<button class="text-3xl text-slate-300 transition-colors hover:text-primary dark:text-slate-600 dark:hover:text-primary">
+<span class="material-symbols-outlined !text-4xl">star</span>
+</button>
+<button class="text-3xl text-slate-300 transition-colors hover:text-primary dark:text-slate-600 dark:hover:text-primary">
+<span class="material-symbols-outlined !text-4xl">star</span>
+</button>
+<button class="text-3xl text-slate-300 transition-colors hover:text-primary dark:text-slate-600 dark:hover:text-primary">
+<span class="material-symbols-outlined !text-4xl">star</span>
+</button>
+<button class="text-3xl text-slate-300 transition-colors hover:text-primary dark:text-slate-600 dark:hover:text-primary">
+<span class="material-symbols-outlined !text-4xl">star</span>
+</button>
+</div>
+<div class="mt-6">
+<textarea class="form-textarea w-full rounded-lg border-slate-300 bg-background-light p-4 text-base text-slate-900 placeholder-slate-400 focus:border-primary focus:ring-primary dark:border-slate-700 dark:bg-background-dark dark:text-slate-50 dark:placeholder-slate-500 dark:focus:border-primary" placeholder="Write a review" rows="4"></textarea>
+</div>
+</section>
+<section class="mt-8">
+<h2 class="text-xl font-bold text-slate-900 dark:text-slate-50">
+              Add a tip
+            </h2>
+<div class="mt-4 grid grid-cols-3 gap-3 sm:grid-cols-5">
+<label>
+<input class="peer sr-only" name="tip" type="radio" value="no-tip"/>
+<div class="flex h-16 cursor-pointer flex-col items-center justify-center rounded-lg border-2 border-slate-300 bg-background-light text-center text-sm font-medium text-slate-700 transition-colors peer-checked:border-primary peer-checked:bg-primary/10 peer-checked:text-primary dark:border-slate-700 dark:bg-background-dark dark:text-slate-300 dark:peer-checked:border-primary dark:peer-checked:bg-primary/20 dark:peer-checked:text-primary">
+                  No tip
+                </div>
+</label>
+<label>
+<input checked="" class="peer sr-only" name="tip" type="radio" value="10"/>
+<div class="flex h-16 cursor-pointer flex-col items-center justify-center rounded-lg border-2 border-slate-300 bg-background-light text-center text-sm font-medium text-slate-700 transition-colors peer-checked:border-primary peer-checked:bg-primary/10 peer-checked:text-primary dark:border-slate-700 dark:bg-background-dark dark:text-slate-300 dark:peer-checked:border-primary dark:peer-checked:bg-primary/20 dark:peer-checked:text-primary">
+<span class="text-lg font-bold">10%</span>
+<span class="text-xs text-slate-500 dark:text-slate-400">$5.00</span>
+</div>
+</label>
+<label>
+<input class="peer sr-only" name="tip" type="radio" value="15"/>
+<div class="flex h-16 cursor-pointer flex-col items-center justify-center rounded-lg border-2 border-slate-300 bg-background-light text-center text-sm font-medium text-slate-700 transition-colors peer-checked:border-primary peer-checked:bg-primary/10 peer-checked:text-primary dark:border-slate-700 dark:bg-background-dark dark:text-slate-300 dark:peer-checked:border-primary dark:peer-checked:bg-primary/20 dark:peer-checked:text-primary">
+<span class="text-lg font-bold">15%</span>
+<span class="text-xs text-slate-500 dark:text-slate-400">$7.50</span>
+</div>
+</label>
+<label>
+<input class="peer sr-only" name="tip" type="radio" value="20"/>
+<div class="flex h-16 cursor-pointer flex-col items-center justify-center rounded-lg border-2 border-slate-300 bg-background-light text-center text-sm font-medium text-slate-700 transition-colors peer-checked:border-primary peer-checked:bg-primary/10 peer-checked:text-primary dark:border-slate-700 dark:bg-background-dark dark:text-slate-300 dark:peer-checked:border-primary dark:peer-checked:bg-primary/20 dark:peer-checked:text-primary">
+<span class="text-lg font-bold">20%</span>
+<span class="text-xs text-slate-500 dark:text-slate-400">$10.00</span>
+</div>
+</label>
+<label>
+<input class="peer sr-only" name="tip" type="radio" value="custom"/>
+<div class="flex h-16 cursor-pointer flex-col items-center justify-center rounded-lg border-2 border-slate-300 bg-background-light text-center text-sm font-medium text-slate-700 transition-colors peer-checked:border-primary peer-checked:bg-primary/10 peer-checked:text-primary dark:border-slate-700 dark:bg-background-dark dark:text-slate-300 dark:peer-checked:border-primary dark:peer-checked:bg-primary/20 dark:peer-checked:text-primary">
+                  Custom
+                </div>
+</label>
+</div>
+</section>
+</div>
+</main>
+<footer class="sticky bottom-0 border-t border-slate-200/80 bg-background-light/80 p-4 backdrop-blur-sm dark:border-slate-800/80 dark:bg-background-dark/80">
+<div class="mx-auto max-w-md">
+<button class="w-full rounded-xl bg-primary py-4 text-center text-base font-bold text-white transition-opacity hover:opacity-90">
+            Submit Review
+          </button>
+</div>
+</footer>
+</div>
+
+</body></html>

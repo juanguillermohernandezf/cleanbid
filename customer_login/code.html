@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+
+<html class="" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>CleanBid Login</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700;800&amp;display=swap" rel="stylesheet"/>
+<script>tailwind.config = {darkMode: "class", theme: {extend: {colors: {primary: "#0c923f", "background-light": "#f6f8f7", "background-dark": "#102217", "text-light": "#101c22", "text-dark": "#f6f7f8", "subtext-light": "#546e7a", "subtext-dark": "#a0b5c0", "input-light": "#e0e7ec", "input-dark": "#1d2b34"}, fontFamily: {display: "Manrope"}, borderRadius: {DEFAULT: "0.25rem", lg: "0.5rem", xl: "0.75rem", full: "9999px"}}}};</script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+      }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="flex flex-col h-screen justify-between p-6">
+<div class="flex flex-col items-center">
+<div class="flex items-center justify-center w-16 h-16 bg-primary rounded-xl mb-6">
+<svg class="h-8 w-8 text-white" fill="currentColor" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm3.5 13.09c-.83.62-1.85.99-2.99.99-1.07 0-2.09-.34-2.89-.92L8 16.5V18h8v-1.5l-1.5-1.41zM18 13c0-3.31-2.69-6-6-6s-6 2.69-6 6c0 1.01.25 1.94.68 2.77l1.32-1.32C9.66 14.1 9.5 13.58 9.5 13c0-1.38 1.12-2.5 2.5-2.5s2.5 1.12 2.5 2.5c0 .58-.16 1.1-.43 1.55l1.32 1.32C17.75 14.94 18 14.01 18 13z"></path>
+</svg>
+</div>
+<h1 class="text-3xl font-bold text-text-light dark:text-text-dark text-center mb-2">Bienvenido</h1>
+<p class="text-base text-subtext-light dark:text-subtext-dark text-center mb-8">Entra a tu cuenta CLEANBID</p>
+<div class="w-full max-w-sm">
+<div class="relative mb-6">
+<input class="w-full h-14 pl-4 pr-4 py-2 bg-input-light dark:bg-input-dark text-text-light dark:text-text-dark placeholder-subtext-light dark:placeholder-subtext-dark border-2 border-transparent focus:border-primary focus:ring-0 rounded-lg transition-colors" placeholder="Email or phone number" type="text"/>
+</div>
+<button class="w-full h-14 bg-primary text-white font-bold rounded-lg hover:bg-primary/90 transition-colors">Continue</button>
+</div>
+</div>
+<div class="text-center w-full max-w-sm mx-auto">
+<p class="text-xs text-subtext-light dark:text-subtext-dark">By continuing, you agree to our <a class="font-bold text-primary" href="#">Terms of Service</a> and <a class="font-bold text-primary" href="#">Privacy Policy</a>.</p>
+</div>
+</div>
+</body></html>

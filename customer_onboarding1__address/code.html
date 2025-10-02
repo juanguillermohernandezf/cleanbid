@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>CleanBid - Address</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">tailwind.config = {darkMode: "class", theme: {extend: {colors: {primary: "#0c923f", "background-light": "#f6f8f7", "background-dark": "#102217"}, fontFamily: {display: "Manrope"}, borderRadius: {DEFAULT: "0.25rem", lg: "0.5rem", xl: "0.75rem", full: "9999px"}}}};</script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings:
+            'FILL' 0,
+            'wght' 400,
+            'GRAD' 0,
+            'opsz' 24
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="flex flex-col h-screen">
+<header class="flex items-center justify-between p-4">
+<button class="p-2 text-gray-700 dark:text-gray-300">
+<span class="material-symbols-outlined">arrow_back_ios_new</span>
+</button>
+<h1 class="text-lg font-bold text-center text-gray-900 dark:text-white flex-grow">Donde te encuentras?</h1>
+<div class="w-8"></div>
+</header>
+<main class="flex-grow px-4 pt-4 pb-6 flex flex-col">
+<div class="relative mb-4">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-gray-400 dark:text-gray-500">search</span>
+<input class="w-full pl-10 pr-4 py-3 rounded-lg border-none bg-white dark:bg-background-dark dark:text-white placeholder-gray-400 dark:placeholder-gray-500 focus:ring-2 focus:ring-primary" placeholder="Enter your address" type="text"/>
+</div>
+<div class="flex-grow rounded-xl overflow-hidden shadow-sm">
+<img alt="Map showing a selected location" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCPoMuo8fAaIKxFlgo87Pml6n-hmsKGxt_QOE4e7wPHWzTg6aD4AeD62D5H_AINrzCdvhnJAv1uceiDoIqfN3U6huFO1BznwvydhgKSd9foAufu8kExQ1k9-p6Wl59DRMAF77D-O5P5HA4jzsn7ZEPaWw5s0AdLpSzhWKD-BfE2X4h0hE5_joP54zIaUMy0FfmRCoWMmVJ601Bkq6qziMz4pVIWzJhxeHn37ceWURbRyPy_YMlCxOLGAHHU16FJ_nCDCiebjby7kZIB"/>
+</div>
+</main>
+<footer class="px-4 py-6">
+<button class="w-full bg-primary text-white font-bold py-3 rounded-lg hover:bg-opacity-90 transition-colors">
+                Continue
+            </button>
+</footer>
+</div>
+</body></html>

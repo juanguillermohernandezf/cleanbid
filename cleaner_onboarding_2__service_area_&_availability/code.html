@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>CleanBid - Onboarding</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#1193d4",
+            "background-light": "#f6f7f8",
+            "background-dark": "#101c22",
+          },
+          fontFamily: {
+            "display": ["Manrope"]
+          },
+          borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+        },
+      },
+    }
+  </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-gray-800 dark:text-gray-200">
+<div class="flex flex-col h-screen">
+<header class="flex items-center p-4 border-b border-gray-200 dark:border-gray-800">
+<button class="p-2">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<h1 class="text-xl font-bold text-center flex-grow -ml-10">Service Area</h1>
+</header>
+<main class="flex-grow p-6 space-y-8 overflow-y-auto">
+<div class="space-y-4">
+<div class="flex justify-between items-center">
+<h2 class="text-lg font-bold">Radius</h2>
+<span class="font-semibold text-primary">25 mi</span>
+</div>
+<div class="relative pt-1">
+<input class="w-full h-2 bg-gray-200 dark:bg-gray-700 rounded-lg appearance-none cursor-pointer [&amp;::-webkit-slider-thumb]:appearance-none [&amp;::-webkit-slider-thumb]:h-5 [&amp;::-webkit-slider-thumb]:w-5 [&amp;::-webkit-slider-thumb]:rounded-full [&amp;::-webkit-slider-thumb]:bg-primary" max="100" min="1" type="range" value="25"/>
+</div>
+</div>
+<div class="space-y-4">
+<h2 class="text-lg font-bold">ZIP codes</h2>
+<div class="flex flex-wrap gap-3">
+<div class="bg-primary/20 text-primary font-semibold py-2 px-4 rounded-full flex items-center gap-2">
+<span>90210</span>
+<button class="text-primary/70 hover:text-primary">
+<span class="material-symbols-outlined text-base">close</span>
+</button>
+</div>
+<div class="bg-primary/20 text-primary font-semibold py-2 px-4 rounded-full flex items-center gap-2">
+<span>90045</span>
+<button class="text-primary/70 hover:text-primary">
+<span class="material-symbols-outlined text-base">close</span>
+</button>
+</div>
+<div class="bg-primary/20 text-primary font-semibold py-2 px-4 rounded-full flex items-center gap-2">
+<span>90069</span>
+<button class="text-primary/70 hover:text-primary">
+<span class="material-symbols-outlined text-base">close</span>
+</button>
+</div>
+</div>
+<div class="relative">
+<input class="w-full bg-background-light dark:bg-background-dark border-2 border-gray-300 dark:border-gray-700 focus:border-primary focus:ring-0 rounded-lg py-3 px-4 placeholder-gray-400 dark:placeholder-gray-500" placeholder="Add ZIP code" type="text"/>
+<button class="absolute inset-y-0 right-0 flex items-center px-4 text-primary font-bold">Add</button>
+</div>
+</div>
+<div class="space-y-4">
+<h2 class="text-lg font-bold">Availability</h2>
+<div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-7 gap-4">
+<div class="flex flex-col items-center justify-center p-4 space-y-2 bg-primary text-white rounded-xl cursor-pointer">
+<span class="material-symbols-outlined text-3xl">light_mode</span>
+<span class="font-bold">Mon</span>
+</div>
+<div class="flex flex-col items-center justify-center p-4 space-y-2 bg-background-light dark:bg-gray-800 border-2 border-gray-300 dark:border-gray-700 rounded-xl cursor-pointer">
+<span class="material-symbols-outlined text-3xl">light_mode</span>
+<span class="font-bold">Tue</span>
+</div>
+<div class="flex flex-col items-center justify-center p-4 space-y-2 bg-primary text-white rounded-xl cursor-pointer">
+<span class="material-symbols-outlined text-3xl">light_mode</span>
+<span class="font-bold">Wed</span>
+</div>
+<div class="flex flex-col items-center justify-center p-4 space-y-2 bg-background-light dark:bg-gray-800 border-2 border-gray-300 dark:border-gray-700 rounded-xl cursor-pointer">
+<span class="material-symbols-outlined text-3xl">light_mode</span>
+<span class="font-bold">Thu</span>
+</div>
+<div class="flex flex-col items-center justify-center p-4 space-y-2 bg-primary text-white rounded-xl cursor-pointer">
+<span class="material-symbols-outlined text-3xl">light_mode</span>
+<span class="font-bold">Fri</span>
+</div>
+<div class="flex flex-col items-center justify-center p-4 space-y-2 bg-background-light dark:bg-gray-800 border-2 border-gray-300 dark:border-gray-700 rounded-xl cursor-pointer">
+<span class="material-symbols-outlined text-3xl">dark_mode</span>
+<span class="font-bold">Sat</span>
+</div>
+<div class="flex flex-col items-center justify-center p-4 space-y-2 bg-background-light dark:bg-gray-800 border-2 border-gray-300 dark:border-gray-700 rounded-xl cursor-pointer">
+<span class="material-symbols-outlined text-3xl">dark_mode</span>
+<span class="font-bold">Sun</span>
+</div>
+</div>
+</div>
+</main>
+<footer class="p-4 border-t border-gray-200 dark:border-gray-800">
+<div class="flex gap-4">
+<button class="flex-1 py-3 px-4 rounded-lg bg-primary/20 text-primary font-bold">Back</button>
+<button class="flex-1 py-3 px-4 rounded-lg bg-primary text-white font-bold">Next</button>
+</div>
+</footer>
+</div>
+
+</body></html>

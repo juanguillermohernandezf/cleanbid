@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>CleanBid In-Job Tracking</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#1193d4",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101c22",
+                        "foreground-light": "#101c22",
+                        "foreground-dark": "#f6f7f8",
+                        "subtle-light": "#e5e7eb",
+                        "subtle-dark": "#1f2937"
+                    },
+                    fontFamily: {
+                        "display": ["Manrope"]
+                    },
+                    borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" },
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="flex flex-col h-screen justify-between">
+<main class="flex-grow overflow-y-auto">
+<header class="sticky top-0 bg-background-light dark:bg-background-dark/80 backdrop-blur-sm z-10 p-4 flex items-center justify-between border-b border-subtle-light dark:border-subtle-dark">
+<button class="text-foreground-light dark:text-foreground-dark">
+<span class="material-symbols-outlined">arrow_back_ios_new</span>
+</button>
+<h1 class="text-lg font-bold text-foreground-light dark:text-foreground-dark absolute left-1/2 -translate-x-1/2">In Progress</h1>
+<div></div>
+</header>
+<div class="p-4 space-y-8">
+<section class="text-center">
+<p class="text-sm text-foreground-light/70 dark:text-foreground-dark/70 mb-2">Estimated time remaining</p>
+<div class="flex justify-center items-end gap-2">
+<div class="flex flex-col items-center">
+<span class="text-5xl font-bold text-foreground-light dark:text-foreground-dark">01</span>
+<span class="text-xs text-foreground-light/70 dark:text-foreground-dark/70">Hours</span>
+</div>
+<span class="text-4xl font-bold text-foreground-light/70 dark:text-foreground-dark/70 pb-1">:</span>
+<div class="flex flex-col items-center">
+<span class="text-5xl font-bold text-foreground-light dark:text-foreground-dark">23</span>
+<span class="text-xs text-foreground-light/70 dark:text-foreground-dark/70">Minutes</span>
+</div>
+<span class="text-4xl font-bold text-foreground-light/70 dark:text-foreground-dark/70 pb-1">:</span>
+<div class="flex flex-col items-center">
+<span class="text-5xl font-bold text-foreground-light dark:text-foreground-dark">45</span>
+<span class="text-xs text-foreground-light/70 dark:text-foreground-dark/70">Seconds</span>
+</div>
+</div>
+</section>
+<section>
+<h2 class="text-xl font-bold text-foreground-light dark:text-foreground-dark mb-4">Contact Cleaner</h2>
+<div class="grid grid-cols-2 gap-4">
+<button class="flex items-center justify-center gap-2 py-3 px-4 bg-primary text-white rounded-lg font-semibold w-full">
+<span class="material-symbols-outlined text-xl">chat</span>
+<span>Chat</span>
+</button>
+<button class="flex items-center justify-center gap-2 py-3 px-4 bg-subtle-light dark:bg-subtle-dark text-foreground-light dark:text-foreground-dark rounded-lg font-semibold w-full">
+<span class="material-symbols-outlined text-xl">call</span>
+<span>Call</span>
+</button>
+</div>
+</section>
+<section>
+<h2 class="text-xl font-bold text-foreground-light dark:text-foreground-dark mb-4">Job Status</h2>
+<div class="relative pl-12">
+<div class="absolute left-6 top-0 bottom-0 w-0.5 bg-primary/20 dark:bg-primary/30"></div>
+<div class="relative mb-8">
+<div class="absolute -left-8 top-1 flex items-center justify-center w-6 h-6 rounded-full bg-primary ring-4 ring-background-light dark:ring-background-dark">
+<span class="material-symbols-outlined text-white text-base">calendar_month</span>
+</div>
+<p class="font-semibold text-foreground-light dark:text-foreground-dark">Scheduled</p>
+<p class="text-sm text-foreground-light/70 dark:text-foreground-dark/70">Yesterday, 10:00 AM</p>
+</div>
+<div class="relative mb-8">
+<div class="absolute -left-8 top-1 flex items-center justify-center w-6 h-6 rounded-full bg-primary ring-4 ring-background-light dark:ring-background-dark">
+<span class="material-symbols-outlined text-white text-base">directions_car</span>
+</div>
+<p class="font-semibold text-foreground-light dark:text-foreground-dark">En Route</p>
+<p class="text-sm text-foreground-light/70 dark:text-foreground-dark/70">Today, 8:45 AM</p>
+</div>
+<div class="relative mb-8">
+<div class="absolute -left-8 top-1 flex items-center justify-center w-6 h-6 rounded-full bg-primary ring-4 ring-background-light dark:ring-background-dark">
+<span class="material-symbols-outlined text-white text-base">cleaning_services</span>
+</div>
+<p class="font-semibold text-foreground-light dark:text-foreground-dark">In Progress</p>
+<p class="text-sm text-foreground-light/70 dark:text-foreground-dark/70">Today, 9:02 AM</p>
+</div>
+<div class="relative">
+<div class="absolute -left-8 top-1 flex items-center justify-center w-6 h-6 rounded-full bg-subtle-light dark:bg-subtle-dark ring-4 ring-background-light dark:ring-background-dark">
+<span class="material-symbols-outlined text-foreground-light/50 dark:text-foreground-dark/50 text-base">check_circle</span>
+</div>
+<p class="font-semibold text-foreground-light/50 dark:text-foreground-dark/50">Completed</p>
+</div>
+</div>
+</section>
+<section>
+<h2 class="text-xl font-bold text-foreground-light dark:text-foreground-dark mb-4">Need Help?</h2>
+<div class="space-y-3">
+<button class="flex items-center justify-between py-3 px-4 bg-subtle-light dark:bg-subtle-dark text-foreground-light dark:text-foreground-dark rounded-lg font-semibold w-full">
+<span>Reschedule</span>
+<span class="material-symbols-outlined text-xl text-foreground-light/50 dark:text-foreground-dark/50">arrow_forward_ios</span>
+</button>
+<button class="flex items-center justify-between py-3 px-4 bg-subtle-light dark:bg-subtle-dark text-foreground-light dark:text-foreground-dark rounded-lg font-semibold w-full">
+<span>Cancellation Policy</span>
+<span class="material-symbols-outlined text-xl text-foreground-light/50 dark:text-foreground-dark/50">arrow_forward_ios</span>
+</button>
+</div>
+</section>
+</div>
+</main>
+<nav class="flex justify-around border-t border-slate-200 py-2 dark:border-slate-800">
+    <a class="flex flex-col items-center gap-1 text-gray-500 dark:text-gray-400" href="#">
+    <span class="material-symbols-outlined">home</span>
+    <span class="text-xs">Home</span>
+    </a>
+    <a class="flex flex-col items-center gap-1 text-primary dark:text-primary" href="#">
+    <span class="material-symbols-outlined">assignment</span>
+    <span class="text-xs font-bold">Jobs</span>
+    </a>
+    <a class="flex flex-col items-center gap-1 text-gray-500 dark:text-gray-400" href="#">
+    <span class="material-symbols-outlined">chat_bubble_outline</span>
+    <span class="text-xs">Chat</span>
+    </a>
+    <a class="flex flex-col items-center gap-1 text-gray-500 dark:text-gray-400" href="#">
+    <span class="material-symbols-outlined">account_balance_wallet</span>
+    <span class="text-xs">Wallet</span>
+    </a>
+    <a class="flex flex-col items-center gap-1 text-gray-500 dark:text-gray-400" href="#">
+    <span class="material-symbols-outlined">person_outline</span>
+    <span class="text-xs">Profile</span>
+    </a>
+    </nav>
+</div>
+
+</body></html>

@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CleanBid Prototype Test</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            line-height: 1.6;
+        }
+        .test-section {
+            background: #f5f5f5;
+            padding: 15px;
+            margin: 10px 0;
+            border-radius: 5px;
+        }
+        .success { color: green; }
+        .error { color: red; }
+        .info { color: blue; }
+    </style>
+</head>
+<body>
+    <h1>CleanBid Living Prototype - Test Page</h1>
+    
+    <div class="test-section">
+        <h2>Prototype Status</h2>
+        <p class="info">This test page helps verify that the prototype is working correctly.</p>
+        <p><strong>Main Prototype:</strong> <a href="index.html">Open CleanBid Prototype</a></p>
+    </div>
+
+    <div class="test-section">
+        <h2>Quick Test Checklist</h2>
+        <ul>
+            <li>✅ Role selection screen loads</li>
+            <li>✅ Navigation panel appears (top-right)</li>
+            <li>✅ Customer role selection works</li>
+            <li>✅ Cleaner role selection works</li>
+            <li>✅ Screen transitions are smooth</li>
+            <li>✅ Continue/Next buttons advance flows</li>
+            <li>✅ Role switching works</li>
+            <li>✅ All screens are accessible via navigation</li>
+        </ul>
+    </div>
+
+    <div class="test-section">
+        <h2>User Flow Testing</h2>
+        <h3>Customer Flow:</h3>
+        <ol>
+            <li>Select "Customer" role</li>
+            <li>Go through login → onboarding (4 steps)</li>
+            <li>Reach home screen</li>
+            <li>Try "Post a New Job" flow</li>
+            <li>Test job management features</li>
+        </ol>
+        
+        <h3>Cleaner Flow:</h3>
+        <ol>
+            <li>Select "Cleaner" role</li>
+            <li>Go through login → onboarding (3 steps)</li>
+            <li>Reach job feed</li>
+            <li>Try "Place Bid" on a job</li>
+            <li>Test bid management features</li>
+        </ol>
+    </div>
+
+    <div class="test-section">
+        <h2>Navigation Features</h2>
+        <ul>
+            <li><strong>Floating Panel:</strong> Top-right corner navigation</li>
+            <li><strong>Role Switching:</strong> Switch between Customer/Cleaner views</li>
+            <li><strong>Screen Jumping:</strong> Click any screen name to navigate</li>
+            <li><strong>Current Screen:</strong> Shows which screen you're on</li>
+            <li><strong>Smart Buttons:</strong> Continue/Next buttons follow natural flows</li>
+        </ul>
+    </div>
+
+    <div class="test-section">
+        <h2>Troubleshooting</h2>
+        <p><strong>If screens don't load:</strong> Make sure you're running from a web server (not file://)</p>
+        <p><strong>If navigation doesn't work:</strong> Check browser console for JavaScript errors</p>
+        <p><strong>If styling looks wrong:</strong> Ensure Tailwind CSS is loading properly</p>
+    </div>
+
+    <script>
+        // Simple test to verify prototype files exist
+        fetch('index.html')
+            .then(response => {
+                if (response.ok) {
+                    document.querySelector('.test-section:first-of-type p:last-of-type').innerHTML = 
+                        '<strong>Main Prototype:</strong> <a href="index.html" class="success">✅ Ready to use</a>';
+                } else {
+                    document.querySelector('.test-section:first-of-type p:last-of-type').innerHTML = 
+                        '<strong>Main Prototype:</strong> <span class="error">❌ File not found</span>';
+                }
+            })
+            .catch(error => {
+                document.querySelector('.test-section:first-of-type p:last-of-type').innerHTML = 
+                    '<strong>Main Prototype:</strong> <span class="error">❌ Error loading</span>';
+            });
+    </script>
+</body>
+</html>

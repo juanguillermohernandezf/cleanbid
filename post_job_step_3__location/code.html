@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link as="style" href="https://fonts.googleapis.com/css2?display=swap&amp;family=Manrope%3Awght%40400%3B500%3B700%3B800&amp;family=Noto+Sans%3Awght%40400%3B500%3B700%3B900" onload="this.rel='stylesheet'" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            primary: "#1193d4",
+            "background-light": "#f6f7f8",
+            "background-dark": "#101c22",
+          },
+          fontFamily: {
+            display: ["Manrope"],
+          },
+          borderRadius: {
+            DEFAULT: "0.25rem",
+            lg: "0.5rem",
+            xl: "0.75rem",
+            full: "9999px"
+          },
+        },
+      },
+    };
+  </script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="flex h-full min-h-screen w-full flex-col">
+<header class="flex w-full shrink-0 items-center justify-between p-4">
+<button class="flex h-10 w-10 items-center justify-center text-slate-800 dark:text-slate-200">
+<span class="material-symbols-outlined text-2xl"> arrow_back </span>
+</button>
+<h1 class="flex-1 text-center text-lg font-bold text-slate-900 dark:text-white">Post a job</h1>
+<div class="h-10 w-10"></div>
+</header>
+<main class="flex flex-1 flex-col px-4">
+<div class="py-3">
+<p class="text-sm font-medium text-slate-500 dark:text-slate-400 mb-2">Step 3 of 4</p>
+<div class="flex items-center gap-2">
+<div class="h-1.5 flex-1 rounded-full bg-primary"></div>
+<div class="h-1.5 flex-1 rounded-full bg-primary"></div>
+<div class="h-1.5 flex-1 rounded-full bg-primary"></div>
+<div class="h-1.5 flex-1 rounded-full bg-slate-300 dark:bg-slate-700"></div>
+</div>
+</div>
+<h2 class="py-4 text-2xl font-bold text-slate-900 dark:text-white">Confirm your address</h2>
+<div class="relative mb-4">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-slate-400"> search </span>
+<input class="w-full rounded-lg border border-slate-300 bg-transparent py-3 pl-12 pr-4 text-slate-900 placeholder:text-slate-500 focus:border-primary focus:outline-none dark:border-slate-700 dark:text-white dark:placeholder:text-slate-400 dark:focus:border-primary" placeholder="Enter your address" type="text" value="123 Maple Street, Anytown, USA"/>
+</div>
+<div class="flex flex-col gap-2 mb-4">
+<div class="flex items-center gap-3 rounded-lg border border-primary bg-primary/10 p-3 dark:bg-primary/20">
+<span class="material-symbols-outlined text-primary"> location_on </span>
+<div class="flex-1">
+<p class="font-semibold text-slate-800 dark:text-slate-100">123 Maple Street</p>
+<p class="text-sm text-slate-600 dark:text-slate-300">Anytown, USA</p>
+</div>
+</div>
+<div class="flex items-center gap-3 rounded-lg border border-slate-300 p-3 dark:border-slate-700">
+<span class="material-symbols-outlined text-slate-400"> location_on </span>
+<div class="flex-1">
+<p class="font-semibold text-slate-800 dark:text-slate-100">125 Maple Street</p>
+<p class="text-sm text-slate-600 dark:text-slate-300">Anytown, USA</p>
+</div>
+</div>
+</div>
+<div class="relative mb-2 aspect-[4/3] w-full overflow-hidden rounded-xl">
+<div class="absolute inset-0 bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCmYtZWMUAnYm7uIA5rRdtn7x1HfMU1DOUTE56XnZE8-v-1mHqWPdBHJoHU1Zc3ynllWLKxbCAD8TkwsNVLQ7KeA2FfinP_XiIRFV9mxDq5KnbL1wu6OhRWJymMN2m78jYLdqNOpyBLJ3D_onL6FdQmpUlZ7JwEOMsdxtcuQ-LLde5rSYQWJvvln_ZbF_PtYvyrLX8BBGep_ns6DxuV-Ld2uRdjQnKQnNb1XC4Um9elaxlqUH13dzhlyy2pjeBTyjGqoh25zcVwyw3X");'></div>
+<div class="absolute inset-0 bg-black/10 backdrop-blur-md"></div>
+<div class="absolute bottom-3 left-3 flex items-center gap-2 rounded-full bg-black/50 py-1.5 pl-3 pr-4 text-white">
+<span class="material-symbols-outlined text-base"> visibility_off </span>
+<p class="text-xs font-medium">Map is blurred for privacy</p>
+</div>
+</div>
+</main>
+<footer class="mt-auto flex flex-col">
+<div class="p-4">
+<button class="w-full rounded-xl bg-primary py-3.5 text-base font-bold text-white">Confirm &amp; Next</button>
+</div>
+<div class="flex justify-around border-t border-slate-200 bg-background-light py-2 dark:border-slate-800 dark:bg-background-dark">
+<a class="flex flex-col items-center gap-1 text-primary dark:text-primary" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;"> home </span>
+<span class="text-xs font-medium">Home</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-500 dark:text-slate-400" href="#">
+<span class="material-symbols-outlined"> assignment </span>
+<span class="text-xs font-medium">Jobs</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-500 dark:text-slate-400" href="#">
+<span class="material-symbols-outlined"> chat_bubble </span>
+<span class="text-xs font-medium">Chat</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-500 dark:text-slate-400" href="#">
+<span class="material-symbols-outlined"> account_balance_wallet </span>
+<span class="text-xs font-medium">Wallet</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-500 dark:text-slate-400" href="#">
+<span class="material-symbols-outlined"> person </span>
+<span class="text-xs font-medium">Profile</span>
+</a>
+</div>
+</footer>
+</div>
+
+</body></html>

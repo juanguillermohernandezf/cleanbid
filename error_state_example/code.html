@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>CleanBid Error States</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#1193d4",
+            "background-light": "#f6f7f8",
+            "background-dark": "#101c22",
+            "danger-light": "#f7d7d7",
+            "danger-dark": "#3c1818",
+            "danger-foreground-light": "#b91c1c",
+            "danger-foreground-dark": "#fca5a5"
+          },
+          fontFamily: {
+            "display": ["Manrope"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings:
+      'FILL' 1,
+      'wght' 400,
+      'GRAD' 0,
+      'opsz' 24
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="p-4 space-y-8">
+<div class="flex flex-col items-center justify-center text-center p-8 rounded-xl bg-background-light dark:bg-background-dark shadow-lg">
+<span class="material-symbols-outlined text-5xl text-danger-foreground-light dark:text-danger-foreground-dark mb-4">
+        wifi_off
+      </span>
+<h2 class="text-xl font-bold text-gray-800 dark:text-white mb-2">Network Error</h2>
+<p class="text-gray-600 dark:text-gray-400 mb-6">We couldn't connect to our servers. Please check your internet connection and try again.</p>
+<button class="flex items-center justify-center gap-2 w-full max-w-xs h-12 px-6 bg-primary text-white font-bold rounded-lg hover:bg-primary/90 transition-colors">
+<span class="material-symbols-outlined">
+          refresh
+        </span>
+<span>Retry</span>
+</button>
+</div>
+<div class="bg-background-light dark:bg-background-dark rounded-xl shadow-lg overflow-hidden">
+<div class="p-6">
+<div class="flex items-center gap-4">
+<div class="flex-shrink-0 w-12 h-12 rounded-full bg-danger-light dark:bg-danger-dark flex items-center justify-center">
+<span class="material-symbols-outlined text-3xl text-danger-foreground-light dark:text-danger-foreground-dark">
+              credit_card_off
+            </span>
+</div>
+<div>
+<h3 class="text-lg font-bold text-gray-900 dark:text-white">Payment Failed</h3>
+<p class="text-sm text-gray-600 dark:text-gray-400">Your card was declined. Please try a different payment method.</p>
+</div>
+</div>
+<div class="mt-6 flex justify-end gap-3">
+<button class="h-10 px-4 rounded-lg bg-gray-200 dark:bg-gray-700 text-gray-800 dark:text-gray-200 text-sm font-bold hover:bg-gray-300 dark:hover:bg-gray-600 transition-colors">
+            Dismiss
+          </button>
+<button class="h-10 px-4 rounded-lg bg-primary text-white text-sm font-bold hover:bg-primary/90 transition-colors">
+            Update Payment
+          </button>
+</div>
+</div>
+</div>
+<div class="bg-background-light dark:bg-background-dark p-6 rounded-xl shadow-lg">
+<div class="flex items-center gap-4 mb-4">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-lg size-14" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBLPRq8Tw3cK1g0tDk_JkeKtODOI375nwWnCj9yNO4AuLXV9xynd-YZ9X6svTBq9mJ0HVH8k4lB1KYFRPoQDod5mg2FqkaE4-DS8FBoGPybbnIVNkQS_5bX24CJHc8iQ3X7sUEuF-qrpwrR7reOnM4uwwVS8AeZAR7Nosb7J4r7OJR00NgjH29IZKcfi7QYRQgFbmO8MF0_SmdvhTYRi5NwucaQZOIFCjgGFWmdJnzdgRDvDYjdo_q26F3CWZuimbCxTSGdu7P4Ve6-");'></div>
+<div class="flex flex-col justify-center">
+<p class="text-gray-900 dark:text-white text-base font-bold leading-normal line-clamp-1">House Cleaning</p>
+<p class="text-gray-500 dark:text-gray-400 text-sm font-normal leading-normal line-clamp-2">123 Main St, Anytown</p>
+</div>
+</div>
+<label class="block text-sm font-medium text-gray-700 dark:text-gray-300" for="bid-amount">Your Bid</label>
+<div class="mt-1 relative rounded-lg shadow-sm">
+<div class="pointer-events-none absolute inset-y-0 left-0 pl-3 flex items-center">
+<span class="text-gray-500 sm:text-sm">$</span>
+</div>
+<input aria-describedby="bid-error" aria-invalid="true" class="form-input block w-full pl-7 pr-12 text-base h-14 rounded-lg border-danger-foreground-light dark:border-danger-foreground-dark ring-2 ring-danger-foreground-light dark:ring-danger-foreground-dark bg-background-light dark:bg-background-dark text-gray-900 dark:text-white placeholder:text-gray-400 focus:ring-danger-foreground-light dark:focus:ring-danger-foreground-dark focus:border-danger-foreground-light dark:focus:border-danger-foreground-dark" id="bid-amount" name="bid-amount" placeholder="0.00" type="text" value="45.00"/>
+</div>
+<div class="mt-2 flex items-center gap-2 text-sm text-danger-foreground-light dark:text-danger-foreground-dark" id="bid-error">
+<span class="material-symbols-outlined text-base">
+            error
+        </span>
+<span>Your bid is too low. The minimum bid is $50.</span>
+</div>
+<div class="mt-6 flex justify-end">
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-6 bg-primary text-white text-sm font-bold leading-normal tracking-wide hover:bg-primary/90 transition-colors">
+<span class="truncate">Update Bid</span>
+</button>
+</div>
+</div>
+</div>
+
+</body></html>

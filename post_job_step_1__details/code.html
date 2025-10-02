@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>CleanBid - Post a Job</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            primary: "#1193d4",
+            "background-light": "#f6f7f8",
+            "background-dark": "#101c22",
+          },
+          fontFamily: {
+            display: ["Manrope"],
+          },
+          borderRadius: {
+            DEFAULT: "0.25rem",
+            lg: "0.5rem",
+            xl: "0.75rem",
+            full: "9999px",
+          },
+        },
+      },
+    };
+  </script>
+<style>
+    .no-spinner::-webkit-inner-spin-button,
+    .no-spinner::-webkit-outer-spin-button {
+      -webkit-appearance: none;
+      margin: 0;
+    }
+    .no-spinner {
+      -moz-appearance: textfield;
+    }
+    .material-symbols-outlined {
+      font-variation-settings:
+        'FILL'0,
+        'wght'400,
+        'GRAD'0,
+        'opsz'24
+    }
+    .active .material-symbols-outlined {
+      font-variation-settings:
+        'FILL'1
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-gray-800 dark:text-gray-200">
+<div class="flex h-screen flex-col">
+<header class="flex items-center justify-between border-b border-primary/20 p-4">
+<button class="text-gray-800 dark:text-gray-200">
+<svg class="feather feather-x" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<line x1="18" x2="6" y1="6" y2="18"></line>
+<line x1="6" x2="18" y1="6" y2="18"></line>
+</svg>
+</button>
+<h1 class="flex-1 text-center text-lg font-bold text-gray-900 dark:text-white">Post a Job</h1>
+<div class="w-6"></div>
+</header>
+<main class="flex-1 overflow-y-auto p-6">
+<div class="mb-6">
+<p class="mb-2 text-sm font-medium text-gray-600 dark:text-gray-400">Step 1 of 4</p>
+<div class="flex w-full gap-2">
+<div class="h-1.5 flex-1 rounded-full bg-primary"></div>
+<div class="h-1.5 flex-1 rounded-full bg-primary/20"></div>
+<div class="h-1.5 flex-1 rounded-full bg-primary/20"></div>
+<div class="h-1.5 flex-1 rounded-full bg-primary/20"></div>
+</div>
+</div>
+<div class="space-y-8">
+<div>
+<h2 class="mb-4 text-xl font-bold text-gray-900 dark:text-white">How many rooms and bathrooms?</h2>
+<div class="space-y-4 rounded-lg bg-white p-4 shadow-sm dark:bg-gray-800">
+<div class="flex items-center justify-between">
+<div>
+<p class="font-medium text-gray-900 dark:text-white">Rooms</p>
+<p class="text-sm text-gray-500 dark:text-gray-400">Living room, bedroom, etc.</p>
+</div>
+<div class="flex items-center gap-3">
+<button class="flex h-8 w-8 items-center justify-center rounded-full bg-primary/20 text-primary transition-colors hover:bg-primary/30">-</button>
+<input class="no-spinner w-8 border-none bg-transparent p-0 text-center font-medium text-gray-900 focus:ring-0 dark:text-white" type="number" value="2"/>
+<button class="flex h-8 w-8 items-center justify-center rounded-full bg-primary/20 text-primary transition-colors hover:bg-primary/30">+</button>
+</div>
+</div>
+<div class="border-t border-primary/10"></div>
+<div class="flex items-center justify-between">
+<div>
+<p class="font-medium text-gray-900 dark:text-white">Bathrooms</p>
+<p class="text-sm text-gray-500 dark:text-gray-400">Full or half bathrooms</p>
+</div>
+<div class="flex items-center gap-3">
+<button class="flex h-8 w-8 items-center justify-center rounded-full bg-primary/20 text-primary transition-colors hover:bg-primary/30">-</button>
+<input class="no-spinner w-8 border-none bg-transparent p-0 text-center font-medium text-gray-900 focus:ring-0 dark:text-white" type="number" value="1"/>
+<button class="flex h-8 w-8 items-center justify-center rounded-full bg-primary/20 text-primary transition-colors hover:bg-primary/30">+</button>
+</div>
+</div>
+</div>
+</div>
+<div>
+<h2 class="mb-4 text-xl font-bold text-gray-900 dark:text-white">Any extras?</h2>
+<div class="space-y-3 rounded-lg bg-white p-4 shadow-sm dark:bg-gray-800">
+<label class="flex items-center justify-between">
+<span class="text-gray-800 dark:text-gray-200">Inside fridge</span>
+<input class="h-5 w-5 rounded border-primary/40 bg-transparent text-primary focus:ring-2 focus:ring-primary/50 focus:ring-offset-0 focus:ring-offset-background-light dark:focus:ring-offset-background-dark" type="checkbox"/>
+</label>
+<label class="flex items-center justify-between">
+<span class="text-gray-800 dark:text-gray-200">Inside oven</span>
+<input class="h-5 w-5 rounded border-primary/40 bg-transparent text-primary focus:ring-2 focus:ring-primary/50 focus:ring-offset-0 focus:ring-offset-background-light dark:focus:ring-offset-background-dark" type="checkbox"/>
+</label>
+<label class="flex items-center justify-between">
+<span class="text-gray-800 dark:text-gray-200">Interior windows</span>
+<input class="h-5 w-5 rounded border-primary/40 bg-transparent text-primary focus:ring-2 focus:ring-primary/50 focus:ring-offset-0 focus:ring-offset-background-light dark:focus:ring-offset-background-dark" type="checkbox"/>
+</label>
+</div>
+</div>
+<div>
+<h2 class="mb-4 text-xl font-bold text-gray-900 dark:text-white">Additional notes</h2>
+<textarea class="w-full rounded-lg border-primary/20 bg-white p-4 text-gray-800 placeholder-gray-500 focus:border-primary focus:ring-primary dark:bg-gray-800 dark:text-gray-200 dark:placeholder-gray-400" placeholder="Anything else we should know?" rows="4"></textarea>
+</div>
+</div>
+</main>
+<footer class="p-4 sticky bottom-0 bg-background-light dark:bg-background-dark">
+<button class="w-full bg-primary text-white font-bold py-4 px-5 rounded-xl h-14 flex items-center justify-center hover:bg-primary/90 transition-colors">
+      Next
+    </button>
+<nav class="flex justify-around items-center border-t border-slate-200 dark:border-slate-800 pt-4 mt-4">
+<a class="flex flex-col items-center gap-1 text-gray-500 dark:text-gray-400" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="text-xs">Home</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-primary dark:text-primary" href="#">
+<span class="material-symbols-outlined filled">assignment</span>
+<span class="text-xs font-bold">Jobs</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-gray-500 dark:text-gray-400" href="#">
+<span class="material-symbols-outlined">chat_bubble_outline</span>
+<span class="text-xs">Chat</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-gray-500 dark:text-gray-400" href="#">
+<span class="material-symbols-outlined">account_balance_wallet</span>
+<span class="text-xs">Wallet</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-gray-500 dark:text-gray-400" href="#">
+<span class="material-symbols-outlined">person_outline</span>
+<span class="text-xs">Profile</span>
+</a>
+</nav>
+</footer>
+</div>
+</body></html>

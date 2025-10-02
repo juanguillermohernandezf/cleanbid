@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CleanBid - Living Prototype</title>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#1193d4",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101c22",
+                        "text-light": "#101c22",
+                        "text-dark": "#f6f7f8",
+                        "text-muted-light": "#526068",
+                        "text-muted-dark": "#a0b0b8",
+                        "border-light": "#e5e9ec",
+                        "border-dark": "#2a3b44",
+                    },
+                    fontFamily: {
+                        display: ["Manrope", "sans-serif"],
+                    },
+                    borderRadius: {
+                        DEFAULT: "0.5rem",
+                        lg: "0.75rem",
+                        xl: "1rem",
+                        full: "9999px",
+                    },
+                },
+            },
+        };
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+        }
+        .material-symbols-outlined.filled {
+            font-variation-settings: "FILL" 1, "wght" 400, "GRAD" 0, "opsz" 24;
+        }
+        /* Global theme override: align all screens to green */
+        :root .text-primary { color: #0c2b92 !important; }
+        :root .bg-primary { background-color: #0c2b92 !important; }
+        :root .border-primary { border-color: #0c2b92 !important; }
+        :root .fill-primary { fill: #0c2b92 !important; }
+        :root .stroke-primary { stroke: #0c2b92 !important; }
+        /* Common opacity variants used in screens */
+        :root .bg-primary\/5 { background-color: rgba(12,146,63,0.05) !important; }
+        :root .bg-primary\/10 { background-color: rgba(12,146,63,0.10) !important; }
+        :root .bg-primary\/20 { background-color: rgba(12,146,63,0.20) !important; }
+        :root .bg-primary\/30 { background-color: rgba(12,146,63,0.30) !important; }
+        :root .bg-primary\/50 { background-color: rgba(12,146,63,0.50) !important; }
+        :root .bg-primary\/80 { background-color: rgba(12,146,63,0.80) !important; }
+        :root .bg-primary\/90 { background-color: rgba(12,146,63,0.90) !important; }
+        :root .text-primary\/80 { color: rgba(12,146,63,0.80) !important; }
+        :root .text-primary\/90 { color: rgba(12,146,63,0.90) !important; }
+        :root .ring-primary { --tw-ring-color: #0c923f !important; }
+        :root .focus\:ring-primary:focus { --tw-ring-color: #0c923f !important; }
+        :root .focus\:border-primary:focus { border-color: #0c923f !important; }
+        :root .hover\:bg-primary\/90:hover { background-color: rgba(12,146,63,0.90) !important; }
+        :root .hover\:text-primary:hover { color: #0c923f !important; }
+        .screen {
+            display: none;
+        }
+        .screen.active {
+            display: block;
+        }
+        .fade-in {
+            animation: fadeIn 0.3s ease-in-out;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-text-light dark:text-text-dark">
+    <div id="app" class="min-h-screen">
+        <!-- Screens will be loaded here -->
+    </div>
+
+    <script src="prototype.js"></script>
+</body>
+</html>

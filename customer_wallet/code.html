@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>CleanBid Wallet</title>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link as="style" href="https://fonts.googleapis.com/css2?display=swap&amp;family=Manrope:wght@400;500;700;800" onload="this.rel='stylesheet'" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#1193d4",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101c22",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings:
+            'FILL' 0,
+            'wght' 400,
+            'GRAD' 0,
+            'opsz' 24
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-800 dark:text-slate-200">
+<div class="flex flex-col h-screen justify-between">
+<div class="flex-grow overflow-y-auto pb-24">
+<header class="sticky top-0 z-10 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm">
+<div class="flex items-center p-4">
+<button class="p-2 -ml-2">
+<span class="material-symbols-outlined text-slate-800 dark:text-slate-200">arrow_back_ios_new</span>
+</button>
+<h1 class="text-lg font-bold text-center flex-1 text-slate-900 dark:text-white">Wallet</h1>
+<div class="w-8"></div> 
+</div>
+</header>
+<main class="px-4">
+<section class="mt-6">
+<h2 class="text-xl font-bold text-slate-900 dark:text-white mb-4">Payment Methods</h2>
+<div class="bg-white dark:bg-slate-800/50 rounded-xl shadow-sm">
+<a class="flex items-center gap-4 p-4 border-b border-slate-200 dark:border-slate-700" href="#">
+<div class="bg-center bg-no-repeat aspect-[1.58] bg-contain h-6 w-10 shrink-0" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBBJQOG-IeA9I4CtSRHleB6oDmXzUjTqq6uJvm9UajPwYAAK2vxtp5zlORy6qV2tJJRFDuX421q9NVWsMBlzo9n0giZpy9_1CbKfSJsH3MYjH9xfrhe6s7quOgbXjP5Hr8yia4qRcTMAjkHPA5OvDCqpFA2Of3zAWbMjR9k-W090meF_xqtW1lrRTLQT7A7OC8p1akxuKsIVGNKrFLkr7AMuWp1Gfm6GFWKJkTHIKiEaZdiLRjKpoW6PNDf1UM0DEWOv9E3AYhyFvpa");'></div>
+<div class="flex-grow">
+<p class="font-semibold text-slate-800 dark:text-slate-100">Visa</p>
+<p class="text-sm text-slate-500 dark:text-slate-400">Ending in 4242</p>
+</div>
+<span class="material-symbols-outlined text-slate-400 dark:text-slate-500">chevron_right</span>
+</a>
+<a class="flex items-center gap-4 p-4" href="#">
+<div class="flex items-center justify-center rounded-full bg-primary/10 dark:bg-primary/20 shrink-0 size-10">
+<span class="material-symbols-outlined text-primary">add</span>
+</div>
+<p class="font-medium text-primary flex-1 truncate">Add Payment Method</p>
+</a>
+</div>
+</section>
+<section class="mt-8">
+<h2 class="text-xl font-bold text-slate-900 dark:text-white mb-4">Recent Charges</h2>
+<div class="bg-white dark:bg-slate-800/50 rounded-xl shadow-sm">
+<div class="space-y-2">
+<a class="flex items-center p-4 border-b border-slate-200 dark:border-slate-700" href="#">
+<div class="flex-grow">
+<p class="font-semibold text-slate-800 dark:text-slate-100">$75.00</p>
+<p class="text-sm text-slate-500 dark:text-slate-400">Cleaning Service - Jan 22</p>
+</div>
+<span class="material-symbols-outlined text-slate-400 dark:text-slate-500">receipt_long</span>
+</a>
+<a class="flex items-center p-4 border-b border-slate-200 dark:border-slate-700" href="#">
+<div class="flex-grow">
+<p class="font-semibold text-slate-800 dark:text-slate-100">$60.00</p>
+<p class="text-sm text-slate-500 dark:text-slate-400">Cleaning Service - Jan 15</p>
+</div>
+<span class="material-symbols-outlined text-slate-400 dark:text-slate-500">receipt_long</span>
+</a>
+<a class="flex items-center p-4" href="#">
+<div class="flex-grow">
+<p class="font-semibold text-slate-800 dark:text-slate-100">$85.00</p>
+<p class="text-sm text-slate-500 dark:text-slate-400">Deep Clean Add-on - Jan 8</p>
+</div>
+<span class="material-symbols-outlined text-slate-400 dark:text-slate-500">receipt_long</span>
+</a>
+</div>
+<div class="border-t border-slate-200 dark:border-slate-700">
+<a class="flex items-center gap-4 p-4 text-center justify-center" href="#">
+<p class="font-medium text-primary flex-1 truncate">View All Charges</p>
+<span class="material-symbols-outlined text-primary -mr-2">arrow_forward</span>
+</a>
+</div>
+</div>
+</section>
+<section class="mt-8">
+<h2 class="text-xl font-bold text-slate-900 dark:text-white mb-4">Credits &amp; Promos</h2>
+<div class="bg-white dark:bg-slate-800/50 rounded-xl shadow-sm">
+<a class="flex items-center gap-4 p-4" href="#">
+<div class="flex items-center justify-center rounded-full bg-primary/10 dark:bg-primary/20 shrink-0 size-10">
+<span class="material-symbols-outlined text-primary">sell</span>
+</div>
+<p class="font-medium text-primary flex-1 truncate">Add Promo Code</p>
+<span class="material-symbols-outlined text-slate-400 dark:text-slate-500">chevron_right</span>
+</a>
+</div>
+</section>
+</main>
+</div>
+<nav class="fixed bottom-0 left-0 right-0 bg-background-light dark:bg-background-dark border-t border-slate-200 dark:border-slate-800/50">
+<div class="flex justify-around items-center h-20">
+<a class="flex flex-col items-center gap-1 text-slate-500 dark:text-slate-400" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="text-xs font-medium">Home</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-500 dark:text-slate-400" href="#">
+<span class="material-symbols-outlined">assignment</span>
+<span class="text-xs font-medium">Jobs</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-500 dark:text-slate-400" href="#">
+<span class="material-symbols-outlined">chat_bubble</span>
+<span class="text-xs font-medium">Chat</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-primary dark:text-primary" href="#">
+<span class="material-symbols-outlined">account_balance_wallet</span>
+<span class="text-xs font-bold">Wallet</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-500 dark:text-slate-400" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="text-xs font-medium">Profile</span>
+</a>
+</div>
+<div class="h-safe-area-bottom"></div>
+</nav>
+</div>
+
+</body></html>

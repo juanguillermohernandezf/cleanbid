@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link as="style" href="https://fonts.googleapis.com/css2?display=swap&amp;family=Manrope%3Awght%40400%3B500%3B700%3B800&amp;family=Noto+Sans%3Awght%40400%3B500%3B700%3B900" onload="this.rel='stylesheet'" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            colors: {
+              primary: '#1193d4',
+              'background-light': '#f6f7f8',
+              'background-dark': '#101c22',
+            },
+            fontFamily: {
+              display: ['Manrope'],
+            },
+            borderRadius: { DEFAULT: '0.25rem', lg: '0.5rem', xl: '0.75rem', full: '9999px' },
+          },
+        },
+      };
+    </script>
+<style type="text/tailwindcss">
+      @layer base {
+        :root {
+          --checkbox-tick-svg: url("data:image/svg+xml,%3csvg viewBox='0 0 16 16' fill='white' xmlns='http://www.w3.org/2000/svg'%3e%3cpath d='M12.207 4.793a1 1 0 010 1.414l-5 5a1 1 0 01-1.414 0l-2-2a1 1 0 011.414-1.414L6.5 9.086l4.293-4.293a1 1 0 011.414 0z'/%3e%3c/svg%3e");
+        }
+        input[type='checkbox'] {
+          background-color: transparent;
+        }
+        input[type='checkbox']:checked {
+          background-color: theme('colors.primary');
+          border-color: theme('colors.primary');
+          background-image: var(--checkbox-tick-svg);
+        }
+      }
+    </style>
+<title>Stitch Design</title>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="flex h-full min-h-screen w-full flex-col">
+<header class="sticky top-0 z-10 flex items-center border-b border-white/10 bg-background-light/80 px-4 py-3 backdrop-blur-sm dark:bg-background-dark/80">
+<button class="flex items-center justify-center text-black dark:text-white">
+<span class="material-symbols-outlined"> close </span>
+</button>
+<h1 class="flex-1 text-center text-lg font-bold text-black dark:text-white">Complete Job</h1>
+<div class="w-6"></div>
+</header>
+<main class="flex-1 overflow-y-auto p-6">
+<div class="space-y-8">
+<div>
+<h2 class="text-xl font-bold text-black dark:text-white">Completion Checklist</h2>
+<div class="mt-4 space-y-4 rounded-lg bg-white p-4 dark:bg-black/20">
+<label class="flex items-center gap-x-3">
+<input class="h-5 w-5 rounded border-2 border-gray-300 text-primary focus:ring-primary/50 focus:ring-offset-0 dark:border-gray-600" type="checkbox"/>
+<span class="text-base text-black dark:text-white">All rooms cleaned</span>
+</label>
+<hr class="border-gray-200 dark:border-gray-700"/>
+<label class="flex items-center gap-x-3">
+<input class="h-5 w-5 rounded border-2 border-gray-300 text-primary focus:ring-primary/50 focus:ring-offset-0 dark:border-gray-600" type="checkbox"/>
+<span class="text-base text-black dark:text-white">Trash emptied</span>
+</label>
+<hr class="border-gray-200 dark:border-gray-700"/>
+<label class="flex items-center gap-x-3">
+<input class="h-5 w-5 rounded border-2 border-gray-300 text-primary focus:ring-primary/50 focus:ring-offset-0 dark:border-gray-600" type="checkbox"/>
+<span class="text-base text-black dark:text-white">Floors vacuumed and mopped</span>
+</label>
+<hr class="border-gray-200 dark:border-gray-700"/>
+<label class="flex items-center gap-x-3">
+<input class="h-5 w-5 rounded border-2 border-gray-300 text-primary focus:ring-primary/50 focus:ring-offset-0 dark:border-gray-600" type="checkbox"/>
+<span class="text-base text-black dark:text-white">Surfaces dusted</span>
+</label>
+<hr class="border-gray-200 dark:border-gray-700"/>
+<label class="flex items-center gap-x-3">
+<input class="h-5 w-5 rounded border-2 border-gray-300 text-primary focus:ring-primary/50 focus:ring-offset-0 dark:border-gray-600" type="checkbox"/>
+<span class="text-base text-black dark:text-white">Bathrooms sanitized</span>
+</label>
+</div>
+</div>
+<div>
+<h2 class="text-xl font-bold text-black dark:text-white">Photos <span class="font-normal text-gray-500 dark:text-gray-400">(Optional)</span></h2>
+<div class="mt-4 grid grid-cols-3 gap-4">
+<div class="relative col-span-3 sm:col-span-1">
+<img alt="Living room after cleaning" class="aspect-square w-full rounded-lg object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDgXh0hHK19Wen_tGX_Iae1OYXObqZ3uC7elOpBZRMgFVjOX3aexgYwdV2W3R9vrmHrJKEI0pxPVzUfcnglbVzfI-jvXfTrXxij_KKn2n4IUuVQPtzRbc6j85dboBI4fVeeqmZ4lz0zmq6utRzovGZ0PA3HZss6uERVN0HlmiBY3SlSit8nUMX6QyWcgszRl-wleg2T_NVDhNQUrepbcmKTe861lhpzL1BM7i1eXzuCCzFsGzGi91XnLBiwm1K2MRHoDLWHNQp5CoMF"/>
+</div>
+<div class="relative">
+<img alt="Kitchen after cleaning" class="aspect-square w-full rounded-lg object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB-1B_B23q2uJWKMQTsknTPwHJUGcybF11RmGHB3cBCxnsoHiHzIeEM4_NXqCQM3D1BrjYjig8SFYRkybvVYaZOIJ3pV7nQ4ZgaSMfygCHfAMLqAjfpkA5KIoZSSuNnoqtUeSQIVzDKOEUY_Ce2RY-RSNu8Ox3elaTRQFFHDPIQifUQ2o85LUtrbATpDKTIOuC2PEUxuiY10aAMDEBAie626vSnp9Vrdt3gVlk5LEwpPaDtlsiynMk3uNOVLq9lBu3qNvhd7-AgYfGM"/>
+</div>
+<div class="relative">
+<img alt="Bathroom after cleaning" class="aspect-square w-full rounded-lg object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBykDzCjcAmSgYYvTkncjTMCmKEHu4hTYpugQB5junsogayZ3965FdI3MVBanQ_t8vXnWYng0EBiuYnlQSCitC5XcINxDLoONqKe4nfXWawxUKE0w3o5r91uz9bUww33Bdk6yhsKiiiyR-db3fTjGGzamnSvC0WvzR9EinTgnRCD1AvNPApScvse4u4bvLEQtjVNi97ohUlc2c-sT7Hgf4OSHHR3Vdb62ukxzgBdWZUgXA51PDTEjPECiOhsPh0EOkpO1Y8IAlMs_a-"/>
+</div>
+<button class="flex aspect-square w-full flex-col items-center justify-center rounded-lg border-2 border-dashed border-gray-300 bg-white/20 text-gray-500 transition-colors hover:bg-primary/10 hover:text-primary dark:border-gray-600 dark:text-gray-400 dark:hover:border-primary/50 dark:hover:bg-primary/20">
+<span class="material-symbols-outlined text-4xl"> add_a_photo </span>
+<span class="mt-1 text-sm font-semibold">Add Photo</span>
+</button>
+</div>
+</div>
+<div>
+<h2 class="text-xl font-bold text-black dark:text-white">Notes</h2>
+<div class="mt-4">
+<textarea class="w-full rounded-lg border-gray-300 bg-white p-4 text-base text-black focus:border-primary focus:ring-primary/50 dark:border-gray-600 dark:bg-black/20 dark:text-white dark:placeholder-gray-400" placeholder="Add any notes about the job..." rows="4"></textarea>
+</div>
+</div>
+</div>
+</main>
+<footer class="sticky bottom-0 border-t border-white/10 bg-background-light/80 px-6 py-4 backdrop-blur-sm dark:bg-background-dark/80">
+<button class="w-full rounded-full bg-primary py-3.5 text-lg font-bold text-white transition-opacity hover:opacity-90" data-action="navigate" data-screen="job_detail_cleaner">Complete</button>
+</footer>
+</div>
+
+</body></html>
